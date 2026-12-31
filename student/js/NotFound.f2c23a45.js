@@ -1,0 +1,1 @@
+import{P as e,f as t}from"./runtime-core.esm-bundler.208d347e.js";import{c as n}from"./index.3661fb9e.js";var r={},i={class:`text-h6`};function a(n,r){return e(),t(`div`,i,` Strani, ki ste jo zahtevali, ni bilo mogoče najti. Preverite, ali je vnešen naslov pravilen ter poskusite znova. `)}var o=n(r,[[`render`,a]]);export{o as default};
